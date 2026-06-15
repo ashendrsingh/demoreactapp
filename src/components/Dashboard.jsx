@@ -13,7 +13,7 @@ const Dashboard = () => {
     setTotalSales(sales);
     setRecentOrders(initialOrders.slice(0, 3));
   }, []);
-
+  
   return (
     <div>
       <div className="page-header">
